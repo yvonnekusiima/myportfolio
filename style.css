@@ -1,3 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&display=swap");
+
 :root {
     --pine: #062f2c;
     --pine-2: #0b3c35;
@@ -8,8 +13,8 @@
     --ink: #18352f;
     --muted: #708077;
     --line: #dce1d6;
-    --font: 'Inter', sans-serif;
-    --display: 'Bricolage Grotesque', Georgia, serif
+    --font: 'Radio Canada Big', sans-serif;
+    --display: 'Radio Canada Big', Georgia, serif
 }
 
 *,
@@ -27,8 +32,11 @@ body {
     margin: 0;
     background: var(--paper);
     color: var(--ink);
-    font: 400 15px/1.7 var(--font);
-    letter-spacing: -0.5px;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.7;
+    font-family: var(--font);
+    letter-spacing: -0.3px !important;
     -webkit-font-smoothing: antialiased
 }
 
@@ -117,10 +125,10 @@ a:focus-visible {
     width: 43px;
     height: 43px;
     border-radius: 50%;
-    font-family: Manrope, sans-serif;
     font-size: 21px;
     font-weight: 800;
-    letter-spacing: -2px
+    letter-spacing: -1px;
+    text-transform: uppercase;
 }
 
 .logo-dot {
@@ -130,7 +138,7 @@ a:focus-visible {
 .logo-label {
     font-weight: 500;
     font-size: 15px;
-    letter-spacing: -.4px
+    letter-spacing: -.1.5px
 }
 
 .desktop-nav {
@@ -140,7 +148,7 @@ a:focus-visible {
 }
 
 .desktop-nav a {
-    font-size: 13px;
+    font-size: 14px;
     color: #cfdfd8;
     transition: color .2s
 }
@@ -155,8 +163,8 @@ a:focus-visible {
     border-radius: 100px;
     padding: 10px 19px;
     color: white;
-    font-weight: 700;
-    font-size: 12px;
+    font-weight: 500;
+    font-size: 14px;
     white-space: nowrap;
     transition: background .2s, color .2s
 }
@@ -302,8 +310,8 @@ a:focus-visible {
     min-height: 52px;
     padding: 14px 24px;
     border: 1px solid transparent;
-    font-weight: 800;
-    font-size: 12px;
+    font-weight: 500;
+    font-size: 14px;
     cursor: pointer;
     transition: transform .25s, background .25s, border .25s, color .25s
 }
@@ -404,7 +412,7 @@ a:focus-visible {
     min-height: 500px;
     overflow: hidden;
     background: #c8d0a3;
-    border-radius: 2px
+    border-radius: 12px
 }
 
 .portrait-background {
@@ -437,14 +445,14 @@ a:focus-visible {
     position: absolute;
     inset: 0;
     background-image: linear-gradient(#eaf1d218 1px, transparent 1px), linear-gradient(90deg, #eaf1d218 1px, transparent 1px);
-    background-size: 35px 35px
+    background-size: 35px 35px;
 }
 
 .portrait-image {
     position: absolute;
     bottom: 0;
     left: 50%;
-    height: 92%;
+    height: 100%;
     max-width: 125%;
     width: auto;
     object-fit: contain;
@@ -598,7 +606,7 @@ a:focus-visible {
 }
 
 .about-lead strong {
-    font-weight: 700
+    font-weight: 600
 }
 
 .about-details {
@@ -623,7 +631,8 @@ a:focus-visible {
 }
 
 .about-details strong {
-    font-size: 12px
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .inline-link {
@@ -734,8 +743,8 @@ a:focus-visible {
 }
 
 .service-tags span {
-    font-size: 10px;
-    font-weight: 700;
+    font-size: 13px;
+    font-weight: 500;
     border: 1px solid #b5c9b2;
     border-radius: 40px;
     padding: 7px 10px
@@ -890,7 +899,7 @@ a:focus-visible {
 }
 
 .project-meta h3 {
-    font: 400 20px var(--display);
+    font: 600 20px var(--display);
     margin: 0;
     line-height: 1.2
 }
@@ -1088,7 +1097,7 @@ a:focus-visible {
     gap: 34px;
     align-items: center;
     color: var(--lime);
-    font-weight: 700;
+    font-weight: 500;
     font-size: clamp(16px, 2.2vw, 24px);
     border-bottom: 1px solid #a2c480;
     padding-bottom: 8px;
@@ -1116,9 +1125,11 @@ a:focus-visible {
 }
 
 .footer-brand {
-    font: 800 38px Manrope, sans-serif;
+    font-weight: 700;
+    font-size: 38px;
     color: white;
-    letter-spacing: -4px
+    letter-spacing: -1px;
+    text-transform: uppercase;
 }
 
 .footer-brand span {
@@ -1126,7 +1137,7 @@ a:focus-visible {
 }
 
 .footer-main p {
-    font-size: 11px;
+    font-size: 14px;
     line-height: 1.7;
     margin: 0;
     color: #9db3a6
@@ -1136,8 +1147,8 @@ a:focus-visible {
     margin-left: auto;
     display: flex;
     gap: 25px;
-    font-weight: 700;
-    font-size: 12px
+    font-weight: 500;
+    font-size: 14px
 }
 
 .footer-socials a:hover {
@@ -1150,7 +1161,8 @@ a:focus-visible {
     border-top: 1px solid #33594b;
     padding-block: 19px;
     font-size: 10px;
-    letter-spacing: .5px;
+    font-weight: 500;
+    font-size: 14px;
     color: #8ead9c
 }
 
