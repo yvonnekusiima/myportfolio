@@ -12,7 +12,6 @@ const projects = [
   { title: 'MNT Promotions', type: 'Website', category: 'web', url: 'https://mntpromotions.com/', image: 'mnt-promotions.png', bg: '#eadfd9', accent: '#8f5444' },
   { title: 'FIN-A-FARM', type: 'Website', category: 'web', url: 'https://finafarm.co.ug/', image: 'finafarm.png', bg: '#deead2', accent: '#4b6c37' },
   { title: 'Rent Cellar', type: 'Website', category: 'web', url: 'https://rentcellar.com/', image: 'rentcellar.png', bg: '#e4dfe9', accent: '#665270' },
-  { title: 'ElectriMart Wholesalers', type: 'E-commerce', category: 'commerce', url: 'https://electrimart.co.uk/', image: 'electrimart.png', bg: '#dce4ec', accent: '#46628a' },
   { title: 'Ziplord Consultancy', type: 'Website', category: 'web', url: 'https://ziplordconsults.com/', image: 'ziplord.png', bg: '#e5e8d9', accent: '#666c42' },
   { title: 'Malto Tech', type: 'Website', category: 'web', url: 'https://maltotech.com/', image: 'maltotech.png', bg: '#d7e2ed', accent: '#445e85' },
   { title: 'Sapphire Dairy Alternatives', type: 'Website', category: 'web', url: 'https://sapphiredairyfree.com/', image: 'sapphiredairy.png', bg: '#e4e9de', accent: '#50734e' },

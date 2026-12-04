@@ -355,10 +355,9 @@ a:focus-visible {
 }
 
 .hero-mini-stat strong {
-    font-family: Manrope, sans-serif;
-    font-weight: 800;
+    font-weight: 600;
     font-size: 15px;
-    letter-spacing: -.5px
+    letter-spacing: -.3px
 }
 
 .hero-mini-stat strong span {
